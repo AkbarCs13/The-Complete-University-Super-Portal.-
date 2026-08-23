@@ -1,0 +1,42 @@
+# University Super Portal — robots.txt
+# Public marketing pages are indexable. The authenticated portal is not.
+
+User-agent: *
+Allow: /$
+Allow: /about
+Allow: /programs
+Allow: /admissions
+Allow: /contact
+
+# ── Private portal — never index ──────────────────────────
+Disallow: /dashboard
+Disallow: /profile
+Disallow: /students
+Disallow: /teachers
+Disallow: /courses
+Disallow: /assignments
+Disallow: /grades
+Disallow: /attendance
+Disallow: /exams
+Disallow: /finance
+Disallow: /library
+Disallow: /hostel
+Disallow: /research
+Disallow: /messages
+Disallow: /notifications
+Disallow: /documents
+Disallow: /tickets
+Disallow: /settings
+Disallow: /analytics
+Disallow: /departments
+Disallow: /calendar
+Disallow: /api/
+
+# Block common crawlers from the API entirely
+User-agent: GPTBot
+Disallow: /api/
+
+User-agent: CCBot
+Disallow: /api/
+
+Sitemap: https://university-super-portal.example.edu/sitemap.xml

@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="theme-color" content="#2563eb" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#0f172a" media="(prefers-color-scheme: dark)" />
+    <meta name="color-scheme" content="light dark" />
+
+    <!-- Primary meta -->
+    <title>University of Sindh — Student Portal, Admissions & Academic Services</title>
+    <meta
+      name="description"
+      content="Official digital portal for the University of Sindh. Explore undergraduate and postgraduate programmes, admissions, the academic calendar, library services and examinations, and sign in to the student, faculty and staff portal."
+    />
+    <meta name="author" content="Akbar Ali" />
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
+    <link rel="canonical" href="https://university-super-portal.example.edu/" />
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="University of Sindh Portal" />
+    <meta property="og:locale" content="en_PK" />
+    <meta property="og:url" content="https://university-super-portal.example.edu/" />
+    <meta property="og:title" content="University of Sindh — Student Portal, Admissions & Academic Services" />
+    <meta
+      property="og:description"
+      content="Programmes, admissions, academic calendar, library and examination services — plus secure sign-in for students, faculty and staff."
+    />
+    <meta property="og:image" content="https://university-super-portal.example.edu/og-image.png" />
+    <meta property="og:image:alt" content="University of Sindh digital portal" />
+
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="University of Sindh — Student Portal & Academic Services" />
+    <meta
+      name="twitter:description"
+      content="Programmes, admissions, academic calendar, library and examination services in one modern portal."
+    />
+    <meta name="twitter:image" content="https://university-super-portal.example.edu/og-image.png" />
+
+    <!-- PWA -->
+    <link rel="manifest" href="/manifest.json" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="UoS Portal" />
+
+    <link
+      rel="icon"
+      type="image/svg+xml"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E🎓%3C/text%3E%3C/svg%3E"
+    />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Schema.org: the institution -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "CollegeOrUniversity",
+        "@id": "https://university-super-portal.example.edu/#organization",
+        "name": "University of Sindh",
+        "alternateName": "UoS",
+        "url": "https://university-super-portal.example.edu/",
+        "description": "A public university offering undergraduate, postgraduate and doctoral programmes across science, engineering, management, arts and social sciences.",
+        "foundingDate": "1947",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Allama I. I. Kazi Campus",
+          "addressLocality": "Jamshoro",
+          "addressRegion": "Sindh",
+          "postalCode": "76080",
+          "addressCountry": "PK"
+        },
+        "contactPoint": {
+          "@type": "ContactPoint",
+          "contactType": "Admissions",
+          "email": "admissions@usindh.edu.pk",
+          "availableLanguage": ["English", "Urdu", "Sindhi"]
+        },
+        "sameAs": [
+          "https://www.linkedin.com/in/akbar-ali-632705338/",
+          "https://github.com/AkbarCs13"
+        ]
+      }
+    </script>
+
+    <!-- Schema.org: the website + search action -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "WebSite",
+        "@id": "https://university-super-portal.example.edu/#website",
+        "url": "https://university-super-portal.example.edu/",
+        "name": "University of Sindh Portal",
+        "publisher": { "@id": "https://university-super-portal.example.edu/#organization" },
+        "inLanguage": "en"
+      }
+    </script>
+
+    <!-- Schema.org: admissions FAQ -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "How do I apply for admission?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Submit an online application through the admissions portal with your academic transcript and CNIC. Applications are reviewed and merit lists are published on the public admissions page."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How do I check my application status?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Use the application status lookup on the admissions page with the email address you applied with. No sign-in is required."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Who can sign in to the student portal?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Enrolled students, faculty and administrative staff receive credentials from the university. The portal provides courses, attendance, grades, fees, library and hostel services."
+            }
+          }
+        ]
+      }
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <noscript>
+      <div style="max-width: 42rem; margin: 4rem auto; padding: 0 1.5rem; font-family: system-ui, sans-serif">
+        <h1>University of Sindh — Student Portal</h1>
+        <p>
+          This portal requires JavaScript. Please enable JavaScript in your browser to access
+          admissions, programmes, the academic calendar and the student portal.
+        </p>
+        <p>For assistance, contact <a href="mailto:info@usindh.edu.pk">info@usindh.edu.pk</a>.</p>
+      </div>
+    </noscript>
+    <script type="module" src="/src/main.tsx"></script>
+    <script>
+      // Register the offline shell service worker (production only).
+      if ('serviceWorker' in navigator && location.protocol === 'https:') {
+        window.addEventListener('load', function () {
+          navigator.serviceWorker.register('/sw.js').catch(function () {
+            /* offline support is progressive — failure is non-fatal */
+          });
+        });
+      }
+    </script>
+  </body>
+</html>
